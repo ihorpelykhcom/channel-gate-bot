@@ -1,0 +1,3 @@
+# Local secrets only; copy to .dev.vars and fill in real values.
+BOT_TOKEN=your_telegram_bot_token
+WEBHOOK_SECRET=random_webhook_secret
